@@ -1,0 +1,35 @@
+---
+title: "Gavin Butler"
+pagetitle: "Gavin Butler"
+description: "Statistics / Data Science and Economics at UCLA. Data analysis, research, and projects."
+page-layout: full
+body-classes: home
+resources:
+  - images/headshot.jpg
+---
+
+::: {.hero}
+::: {.hero-text}
+# [Hi,]{.hi} I'm Gavin {.unnumbered .unlisted}
+
+I'm a senior at UCLA studying Statistics / Data Science and Economics with a passion for building a story from data.  
+
+In summer 2026, I interned as a Pricing Analyst at Global Industrial Company, where I built a linear regression based price elasticity model that identified profit maximization opportunities for top selling products.  
+
+Previously, in summer 2025, I interned as a Data Analyst for the South Shore Clippers of the Hamptons Collegiate Baseball League, where I engineered an end-to-end data analysis pipeline that delivered rapid post-game insights to pitchers and coaches. 
+
+I'm currently looking for full-time roles starting summer 2027 in economics, finance, data science, and analytics. 
+
+Outside of work you'll find me running, backpacking, reading, learning to play guitar, listening to the Grateful Dead, or watching baseball. 
+
+::: {.socials}
+[<i class="bi bi-linkedin"></i>](https://www.linkedin.com/in/gavin-butler-m4){.social aria-label="LinkedIn"}
+[<i class="bi bi-github"></i>](https://github.com/gavinpb12){.social aria-label="GitHub"}
+[<i class="bi bi-envelope-fill"></i>](mailto:gavinb12@g.ucla.edu){.social aria-label="Email"}
+:::
+:::
+
+::: {.hero-photo}
+<img src="images/headshot.jpg" alt="Headshot of Gavin Butler" class="hero-img">
+:::
+:::

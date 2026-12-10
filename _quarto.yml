@@ -1,0 +1,36 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "!README.md"
+
+website:
+  title: "Gavin Butler"
+  description: "Economics and Statistics & Data Science at UCLA. Data analysis, research, and projects."
+  site-url: https://gavinbutler.netlify.app
+  favicon: images/favicon.svg
+  page-navigation: false
+  back-to-top-navigation: false
+  open-graph: true
+  search: false
+  navbar:
+    title: "Gavin Butler"
+    right:
+      - href: projects.qmd
+        text: Projects
+      - href: resume.qmd
+        text: Resume
+      - href: contact.qmd
+        text: Contact
+
+format:
+  html:
+    theme: [flatly, theme-light.scss]
+    css: styles.css
+    include-after-body: _includes/copy-email.html
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true
+
+editor: source

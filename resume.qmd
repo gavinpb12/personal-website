@@ -1,0 +1,124 @@
+---
+title: "Resume"
+page-layout: full
+body-classes: resume-page
+anchor-sections: false
+resources:
+  - "files/resume.pdf"
+---
+
+<a class="btn btn-primary resume-download" href="files/resume.pdf" download="Gavin_Butler_Resume.pdf"><i class="bi bi-download"></i> Download PDF</a>
+
+## Education
+
+::: {.resume-entry}
+::: {.entry-row .entry-head}
+[University of California, Los Angeles (UCLA)]{.entry-title}
+[Los Angeles, CA]{.entry-loc}
+:::
+::: {.entry-row .entry-sub}
+[B.S. Statistics/Data Science · B.A. Economics]{.entry-role}
+[Expected June 2027]{.entry-date}
+:::
+- **GPA:** 3.7, **Coursework:** Time Series Forecasting, Econometrics, Data Mining, Computational Statistics, Public Econ
+:::
+
+## Experience
+
+::: {.resume-entry}
+::: {.entry-row .entry-head}
+[Global Industrial Co.]{.entry-title}
+[Port Washington, NY]{.entry-loc}
+:::
+::: {.entry-row .entry-sub}
+[Pricing Analyst Intern]{.entry-role}
+[June 2026 – August 2026]{.entry-date}
+:::
+- Synthesized 1M+ transactional, competitive, financial, and product data points in Excel to model price elasticity across 420 top-selling SKUs (\$185M R12 sales), identifying 170 SKUs with profit optimization opportunities
+- Leveraged competitive intelligence to accelerate price review workflows and partnered with pricing leadership to A/B test the elasticity model on 65 SKUs, evaluating model accuracy and capturing market response data for training
+- Engineered SQL pipelines across transactional and product datasets to analyze underperforming SKUs, identifying data quality gaps and authoring process improvements across Merchandising, Analytics, and IT workflows
+:::
+
+::: {.resume-entry}
+::: {.entry-row .entry-head}
+[UCLA Digital & Technology Solutions]{.entry-title}
+[Los Angeles, CA]{.entry-loc}
+:::
+::: {.entry-row .entry-sub}
+[Endpoint Support Analyst]{.entry-role}
+[June 2025 – Present]{.entry-date}
+:::
+- Provide key support for desktop operations and user inquiries for 40,000+ customers at UCLA through ServiceNow
+- Resolve enterprise technology incidents via in-person or Bomgar interaction, maintaining network security standards
+- Apply a customer-centric mindset to streamline resolution of technological issues and maximize user satisfaction
+:::
+
+::: {.resume-entry}
+::: {.entry-row .entry-head}
+[Hamptons Collegiate Baseball League (South Shore Clippers)]{.entry-title}
+[Suffolk County, NY]{.entry-loc}
+:::
+::: {.entry-row .entry-sub}
+[Data Analytics Intern]{.entry-role}
+[June 2025 – August 2025]{.entry-date}
+:::
+- Developed a data collection process that recorded 10+ data points on each pitch and engineered a data reporting pipeline in R that auto-generated visualizations for post-game analysis, translating data into insights for pitchers
+- Collaborated with interns to create an analytics database of 50+ pitchers, standardizing reporting frameworks
+- Assisted coaches with player development and game strategy, directly contributing to a 2025 HCBL Championship
+:::
+
+## Extracurriculars
+
+::: {.resume-entry}
+::: {.entry-row .entry-head}
+[Bruin Machine Learning & Analytics (BMLA)]{.entry-title}
+[Los Angeles, CA]{.entry-loc}
+:::
+::: {.entry-row .entry-sub}
+[Co-founder & Senior Data Scientist]{.entry-role}
+[September 2024 – Present]{.entry-date}
+:::
+- Launched a club for students to develop their data science expertise through workshops, projects, and speaker events
+- Execute end-to-end projects focusing on ETL, EDA and ML; develop a final dashboard / model and presentation
+:::
+
+::: {.resume-entry}
+::: {.entry-row .entry-head}
+[Impact Investing Group (UCLA IIG)]{.entry-title}
+[Los Angeles, CA]{.entry-loc}
+:::
+::: {.entry-row .entry-sub}
+[Senior Analyst]{.entry-role}
+[September 2024 – Present]{.entry-date}
+:::
+- Completed a rigorous training program on financial markets, venture capital, bonds, ESG, and market sizing
+- Conduct due diligence on startups, provide consulting services, and present initiatives to grow their business model
+:::
+
+## Projects
+
+::: {.resume-entry}
+::: {.entry-row .entry-head}
+[BMLA March Madness Predictor]{.entry-title}
+[January 2026 – March 2026]{.entry-date}
+:::
+- Simulated the March Madness bracket utilizing XGBoost to predict win probabilities, beat 90% of ESPN brackets
+- Processed large datasets in Excel and R to uncover statistical trends of past tournaments, driving feature engineering
+:::
+
+::: {.resume-entry}
+::: {.entry-row .entry-head}
+[Global Wellbeing & Macroeconomic Analysis]{.entry-title}
+[August 2024 – September 2024]{.entry-date}
+:::
+- Utilized Excel and Power BI to filter data from 170+ countries, create pivot tables, and visualize economic metrics
+- Identified correlations between components of GDP and HDI, assessed their limitations as socioeconomic indices
+:::
+
+## Additional Information
+
+::: {.resume-info}
+- **Skills:** R, Python, SQL, Excel, Power BI, PowerPoint, EDA, ETL, Forecasting (ARIMA, VAR, SSMs), A/B testing
+- **Activities:** Vice President of UCLA Club Baseball, 2025 Fall Semester abroad at Universidad Carlos III de Madrid
+- **Interests:** Learning guitar, The Grateful Dead, backpacking, reading, running, WWII, going to every MLB ballpark
+:::

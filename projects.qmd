@@ -1,0 +1,20 @@
+---
+title: "Projects"
+page-layout: full
+anchor-sections: false
+resources:
+  - images/projects/*.png
+---
+
+::: {.project-grid}
+
+::: {.project-card}
+### [Pitching Analytics Pipeline (R, SQL)](https://github.com/gavinpb12/hcbl-pitching-reports) {.unnumbered}
+
+<img src="images/projects/pitching-heatmaps.png" class="project-img" alt="Strike-zone heat maps for pitcher JA's fastball, slider, and change up against the Southampton Breakers on 7/16/2025, showing how many pitches of each type landed in each of the nine zones.">
+
+
+I designed a pitch-by-pitch data collection process and an R pipeline that turned data from each game into a post-game report, then provided tailored insights to each pitcher.
+:::
+
+:::

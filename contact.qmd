@@ -1,0 +1,11 @@
+---
+title: "Contact"
+page-layout: full
+---
+
+::: {.contact-list}
+- <i class="bi bi-envelope-fill"></i> [gavinb12@g.ucla.edu](mailto:gavinb12@g.ucla.edu)
+- <i class="bi bi-linkedin"></i> [linkedin.com/in/gavin-butler-m4](https://www.linkedin.com/in/gavin-butler-m4)
+- <i class="bi bi-github"></i> [github.com/gavinpb12](https://github.com/gavinpb12)
+- <i class="bi bi-geo-alt-fill"></i> Los Angeles, CA | Long Island, NY
+:::
