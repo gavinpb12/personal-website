@@ -6,24 +6,28 @@ resources:
   - images/projects/*.png
 ---
 
-::: {.project-grid}
-
-::: {.project-card}
+:::::: project-grid
+::: project-card
 ### [Pitching Analytics Pipeline (R, SQL)](https://github.com/gavinpb12/hcbl-pitching-reports) {.unnumbered}
 
-<img src="images/projects/pitching-heatmaps.png" class="project-img" alt="Strike-zone heat maps for pitcher JA's fastball, slider, and change up against the Southampton Breakers on 7/16/2025, showing how many pitches of each type landed in each of the nine zones.">
+<img src="images/projects/pitching-heatmaps.png" alt="Strike-zone heat maps for pitcher JA&apos;s fastball, slider, and change up against the Southampton Breakers on 7/16/2025, showing how many pitches of each type landed in each of the nine zones." class="project-img"/>
 
-
-I designed a pitch-by-pitch data collection process, engineered a reproducible data analysis pipeline, and provided post-game reports with tailored insights to each pitcher.
+I designed a pitch-by-pitch data collection process, engineered a reproducible data analysis pipeline, and provided post-game reports with tailored insights to each pitcher on the South Shore Clippers of the Hamptons Collegiate Baseball League (2025 League Champions).
 :::
 
-::: {.project-card}
+::: project-card
 ### [Forecast Evaluation and Combination (R)](https://github.com/gavinpb12/forecast-combination-evaluation) {.unnumbered}
 
-<img src="images/projects/forecast-oos-comparison.png" class="project-img" alt="Out-of-sample forecasts of U.S. retail sales from May 2024 to April 2026. The ARIMA, ETS, Log Drift, and state-space forecasts track actual sales closely, Prophet over-predicts every month, NNETAR under-predicts, and the naive forecast stays flat.">
-
+<img src="images/projects/forecast-oos-comparison.png" alt="Out-of-sample forecasts of U.S. retail sales from May 2024 to April 2026. The ARIMA, ETS, Log Drift, and state-space forecasts track actual sales closely, Prophet over-predicts every month, NNETAR under-predicts, and the naive forecast stays flat." class="project-img"/>
 
 I tested five forecasting models and three forecast combinations against simple benchmarks on 34 years of U.S. retail sales, and found that an ARIMA model with COVID dummies matched the best benchmark in normal conditions and stayed reliable through the 2020 shock.
 :::
 
+::: project-card
+### [March Madness Predictor (Python)](https://github.com/gavinpb12/March-Madness) {.unnumbered}
+
+<img src="images/projects/march-madness-advancement.png" alt="Heat map of the 16 likeliest champions&apos; chances of reaching each round of the 2026 men&apos;s tournament, from 10,000 simulations. Duke, Arizona and Michigan lead with title odds of about 27%, 17% and 16%." class="project-img"/>
+
+I rebuilt my BMLA team's March Madness model in Python with walk-forward validation, KenPom and matchup edge features, and a 10,000-run bracket simulator, then tested it on the 2026 tournament, where it beat a seed-only baseline and would have placed in the top 23% of Kaggle's 3,485 entries.
 :::
+::::::
