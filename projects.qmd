@@ -32,10 +32,10 @@ I rebuilt my BMLA team's March Madness model in Python with walk-forward validat
 :::
 
 ::: project-card
-### [Solow Growth Model Simulation (Excel, PowerPoint)](https://github.com/gavinpb12/solow-growth-model) {.unnumbered}
+### [Solow Growth Model Simulation (Excel)](https://github.com/gavinpb12/solow-growth-model) {.unnumbered}
 
 <img src="images/projects/solow-consumption-golden-rule.png" alt="Line chart of consumption per effective worker from period 50 to 200. Consumption holds near 1.35, jumps to about 2.02 when the saving rate is cut in period 101, then declines to a new steady state of about 1.55, above the original." class="project-img"/>
 
-I built a Solow growth model in Excel to simulate how a hypothetical economy reaches its steady state and responds to two shocks, then wrote a policy-focused report on the results. Cutting the saving rate from 60% to 40%, the level that maximizes long-run consumption, raised consumption by about 14%, but only faster technological progress permanently raised the growth rate.
+I built a Solow growth model in Excel to simulate how a hypothetical economy reaches its steady state and responds to two shocks, then wrote a policy-focused report on the results. Cutting the saving rate from 60% to 40% raised long-run consumption by about 14%, to its maximum possible level, but only faster technological progress permanently raised the growth rate.
 :::
 ::::::
