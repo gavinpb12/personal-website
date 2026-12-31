@@ -1,11 +1,31 @@
 ---
 title: "Contact"
 page-layout: full
+resources:
+  - images/backpacking.jpg
+  - images/yosemite.jpg
 ---
 
-::: {.contact-list}
+::::: {.contact-layout}
+::: {.contact-left}
+:::: {.contact-list}
 - <i class="bi bi-envelope-fill"></i> [gavinb12@g.ucla.edu](mailto:gavinb12@g.ucla.edu)
 - <i class="bi bi-linkedin"></i> [linkedin.com/in/gavin-butler-m4](https://www.linkedin.com/in/gavin-butler-m4)
 - <i class="bi bi-github"></i> [github.com/gavinpb12](https://github.com/gavinpb12)
 - <i class="bi bi-geo-alt-fill"></i> Los Angeles, CA | Long Island, NY
+::::
+:::: {.contact-photo}
+<figure>
+<img src="images/yosemite.jpg" alt="Gavin Butler on the summit of Half Dome in Yosemite" width="1000" height="616">
+<figcaption>Summit of Half Dome, Yosemite, 2026</figcaption>
+</figure>
+::::
 :::
+
+::: {.contact-photo}
+<figure>
+<img src="images/backpacking.jpg" alt="Gavin Butler wearing a backpacking pack and holding a walking stick on the Tour du Mont Blanc" width="1200" height="900">
+<figcaption>Backpacking the Tour du Mont Blanc, 2026</figcaption>
+</figure>
+:::
+:::::
