@@ -12,15 +12,15 @@ resources:
 ::: {.hero-text}
 # [Hi,]{.hi} I'm Gavin {.unnumbered .unlisted}
 
-I'm a senior at UCLA studying Statistics / Data Science and Economics with a passion for building a story from data.  
+I'm a senior at UCLA studying Statistics / Data Science and Economics. I like taking on open-ended questions, exploring data until I understand the problem, and delivering solutions with lasting impact.
 
-In summer 2026, I interned as a Pricing Analyst at Global Industrial Company, where I built a linear regression based price elasticity model that identified profit maximization opportunities for top selling products.  
+In summer 2026, I interned at Global Industrial, where I built a price elasticity model and designed a live test of it with pricing leadership.
 
-Previously, in summer 2025, I interned as a Data Analyst for the South Shore Clippers of the Hamptons Collegiate Baseball League, where I engineered an end-to-end data analysis pipeline that delivered rapid post-game insights to pitchers and coaches. 
+In summer 2025, I interned with the South Shore Clippers, a collegiate baseball team, where I designed the pitch-level data collection system and the pipeline that turned it into post-game reports for pitchers and coaches.
 
-I'm currently looking for full-time roles starting summer 2027 in economics, finance, data science, and analytics. 
+I'm looking for a full-time role starting summer 2027 in data science, analytics, economics, finance, or public policy.
 
-Outside of work you'll find me running, backpacking, reading, learning to play guitar, listening to the Grateful Dead, or watching baseball. 
+Outside of work, you'll find me running, backpacking, learning guitar, listening to the Grateful Dead, or watching baseball. I'm always up for a good conversation, so feel free to reach out.
 
 ::: {.socials}
 [<i class="bi bi-linkedin"></i>](https://www.linkedin.com/in/gavin-butler-m4){.social aria-label="LinkedIn"}
