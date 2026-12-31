@@ -16,7 +16,7 @@ I'm a senior at UCLA studying Statistics / Data Science and Economics. I like ta
 
 In summer 2026, I interned at Global Industrial, where I built a price elasticity model and designed a live test of it with pricing leadership.
 
-In summer 2025, I interned with the South Shore Clippers, a collegiate baseball team, where I designed the pitch-level data collection system and the pipeline that turned it into post-game reports for pitchers and coaches.
+In summer 2025, I interned with the South Shore Clippers, a collegiate baseball team, where I designed a pitch-level data collection system and a pipeline that turned the data into reports for pitchers and coaches.
 
 I'm looking for a full-time role starting summer 2027 in data science, analytics, economics, finance, or public policy.
 
